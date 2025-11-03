@@ -1,7 +1,12 @@
 emtiazha = []
-for i in range (30):
-    emtiaz = int(input())
-    emtiazha.append(emtiaz)
+i = 0
+while i < 38:
+    emtiaz = int(input("Enter Point: "))
+    if (emtiaz == 0) or (emtiaz == 1) or (emtiaz == 3):
+        emtiazha.append(emtiaz)
+        i += 1
+    else:
+        print ("Invalid Number!")
 bordha = 0
 mosaviha = 0
 bakhtha = 0
